@@ -348,10 +348,12 @@ def build_pdf():
         "never see that compute change directly, only indirectly days later once <i>battery_v</i> sags faster than expected.", P
     ))
     story.append(Paragraph(
-        f"<b>Latency:</b> End-to-end delay has two parts: (1) stream detection delay from true event centre to board decision "
+        f"<b>Latency & Real-Time Pacing Note:</b> End-to-end delay has two parts: (1) stream detection delay from true event centre to board decision "
         f"(<b>{s_d1f['actions']['latency_avg_s']:.3f} s</b> on Day 1, <b>{s_d2f['actions']['latency_avg_s']:.3f} s</b> on Day 2, dominated by the "
-        f"1–2 s sliding window + 2-frame agreement), and (2) hub processing from board decision to owner reply (<b>17.15 ms</b> avg: "
-        f"16.53 ms A1 battery API + <0.1 ms deterministic template reply).", P
+        f"1–2 s sliding window + 2-frame agreement), and (2) hub processing from board decision to owner reply (<b>49 ms</b> avg on Day 1, "
+        f"<b>46 ms</b> avg on Day 2, including our live Assignment 1 FastAPI server + deterministic template reply). During the 5-minute runs, "
+        f"the Windows host briefly fell behind real time by up to 0.36 s (Day 1) and 0.82 s (Day 2) due to 64-byte USB chunk pacing; all scores "
+        f"use the stream's own clock and all four runs are 100% VALID with zero lost samples.", P
     ))
 
     # ---- PAGE 5: EVALUATION & DELIBERATE IMPROVEMENT ----
@@ -441,6 +443,7 @@ def build_pdf():
     story.append(Paragraph("8. What Broke & How We Fixed It", H1))
     story.append(Paragraph("• <b>PyTorch Windows int32 dtype crash in project_models.ipynb:</b> On Windows, NumPy integer arrays default to <i>int32</i>, causing <i>F.cross_entropy</i> to fail with <i>RuntimeError: expected scalar type Long but found Int</i>. Fixed by passing <i>dtype=torch.long</i> in <i>train()</i>.", Bullet))
     story.append(Paragraph("• <b>Python 3.11 f-string syntax error in export_model.py:</b> Line 95 of the kit's <i>export_model.py</i> uses nested double quotes inside an f-string (valid in Python 3.12+ only). Rather than modifying the read-only kit script, we ran <i>export_model.py</i> under our local Python 3.12 interpreter, keeping the script unmodified.", Bullet))
+    story.append(Paragraph("• <b>ESP32-S3 USB-Serial/JTAG RX buffer overflow & Windows DTR reset:</b> On the real ESP32-S3 (COM8, Core 3.3.12), writing 678-byte audio+IMU bursts overflowed the default 256-byte USB-Serial/JTAG RX buffer (bad_crc=404), and reopening COM8 reset placement/kernel back to flash/c. Fixed by adding <i>Serial.setRxBufferSize(16384)</i> before <i>Serial.begin()</i> in <i>doorbell_system.ino</i>, 64-byte USB-FS chunk pacing in <i>play_scene.py</i>, and <i>--place / --kernel</i> flags applied on the active serial session—yielding 4/4 VALID runs with 0 dropped bytes out of 10,170,013 B/day.", Bullet))
     story.append(Paragraph("• <b>Post-tilt false wake-up on Day 1:</b> Returning the device upright after a DND tilt at t=109 s triggered a false 'knock' wake-up at 111.2 s (12 false wakes/h). Adding a 3.0 s post-tilt settle window in <i>door_logic.h</i> eliminated it completely.", Bullet))
 
     story.append(Paragraph("9. LLM Usage Log", H1))

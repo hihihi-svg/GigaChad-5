@@ -52,6 +52,8 @@ def main():
     ap.add_argument("--note", default="", help="one line about what you changed")
     ap.add_argument("--hub", help="e.g. http://localhost:8000")
     ap.add_argument("--set", nargs="*", default=[], help="name=value settings for this run")
+    ap.add_argument("--place", nargs="*", default=[], help="model:place e.g. word:sram gesture:sram")
+    ap.add_argument("--kernel", nargs="*", default=[], help="model:kernel e.g. word:simd gesture:simd")
     ap.add_argument("--day", type=int, default=1, help="which day at the door (door_scene.py --day)")
     ap.add_argument("--seconds", type=float, help="play only this much of the scene")
     ap.add_argument("--speed", type=float, default=1.0, help="1 = real time (use 1 for anything you report)")
@@ -73,6 +75,14 @@ def main():
         truth["actions"] = [e for e in truth["actions"] if e["t"] <= truth["seconds"] - 0.5]
 
     b = Board(a.port)
+    for spec in a.place:
+        m, p = spec.split(":", 1)
+        r = b.cmd(f"PLACE {m} {p}")
+        if not r.startswith("OK"): sys.exit(r)
+    for spec in a.kernel:
+        m, k = spec.split(":", 1)
+        r = b.cmd(f"KERNEL {m} {k}")
+        if not r.startswith("OK"): sys.exit(r)
     if a.set:
         r = b.cmd("SET " + " ".join(a.set))
         if not r.startswith("OK"): sys.exit(r)
@@ -160,7 +170,11 @@ def main():
         pa = frame("A", 2 * k, audio[k * AUDIO_PER_TICK:(k + 1) * AUDIO_PER_TICK].astype("<i2").tobytes())
         pm = frame("M", 2 * k + 1, imu[k].astype("<i2").tobytes())
         try:
-            b.s.write(pa + pm); sent_bytes += len(pa) + len(pm)
+            pkt = pa + pm
+            for off in range(0, len(pkt), 64):
+                b.s.write(pkt[off:off + 64])
+                if off + 64 < len(pkt): time.sleep(0.0003)
+            sent_bytes += len(pkt)
         except Exception as ex:                                     # the port went away (unplugged, reset)
             problems.append(f"could not send to the board after {k * TICK:.1f} s: {type(ex).__name__}: {ex}"); break
         due = t0 + (k + 1) * TICK / a.speed

@@ -19,9 +19,5 @@ Start-Process -FilePath "powershell" -ArgumentList "-NoExit","-Command","Set-Loc
 
 Write-Host ""
 Write-Host "Demo Day commands (replace <PORT> and <N>):" -ForegroundColor Yellow
-Write-Host "  python board_link.py --port <PORT> send `"PLACE word sram`""
-Write-Host "  python board_link.py --port <PORT> send `"PLACE gesture sram`""
-Write-Host "  python board_link.py --port <PORT> send `"KERNEL word simd`""
-Write-Host "  python board_link.py --port <PORT> send `"KERNEL gesture simd`""
 Write-Host "  python door_scene.py --team 11 --day <N>"
-Write-Host "  python play_scene.py --team 11 --port <PORT> --day <N> --hub http://localhost:8000 --tag demo"
+Write-Host "  python play_scene.py --team 11 --port <PORT> --day <N> --hub http://127.0.0.1:8000 --place word:sram gesture:sram --kernel word:simd gesture:simd --tag demo"
