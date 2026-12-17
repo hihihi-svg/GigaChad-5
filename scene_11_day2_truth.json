@@ -1,0 +1,437 @@
+{
+ "team": 11,
+ "seconds": 300,
+ "fs_audio": 16000,
+ "fs_imu": 50,
+ "awake_s": 6.0,
+ "events": [
+  {
+   "t": 1.944,
+   "kind": "gesture",
+   "label": "knock",
+   "counts": true
+  },
+  {
+   "t": 5.541,
+   "kind": "word",
+   "label": "on",
+   "counts": true
+  },
+  {
+   "t": 14.369,
+   "kind": "gesture",
+   "label": "wave",
+   "counts": true
+  },
+  {
+   "t": 17.14,
+   "kind": "word",
+   "label": "on",
+   "counts": true
+  },
+  {
+   "t": 26.554,
+   "kind": "word",
+   "label": "on",
+   "counts": true
+  },
+  {
+   "t": 33.351,
+   "kind": "word",
+   "label": "on",
+   "counts": true
+  },
+  {
+   "t": 40.857,
+   "kind": "gesture",
+   "label": "tilt",
+   "counts": true
+  },
+  {
+   "t": 47.067,
+   "kind": "gesture",
+   "label": "wave",
+   "counts": true
+  },
+  {
+   "t": 49.887,
+   "kind": "word",
+   "label": "on",
+   "counts": true
+  },
+  {
+   "t": 57.276,
+   "kind": "gesture",
+   "label": "wave",
+   "counts": true
+  },
+  {
+   "t": 60.346,
+   "kind": "word",
+   "label": "on",
+   "counts": true
+  },
+  {
+   "t": 68.092,
+   "kind": "gesture",
+   "label": "wave",
+   "counts": true
+  },
+  {
+   "t": 71.988,
+   "kind": "gesture",
+   "label": "shake",
+   "counts": true
+  },
+  {
+   "t": 79.712,
+   "kind": "gesture",
+   "label": "knock",
+   "counts": true
+  },
+  {
+   "t": 83.672,
+   "kind": "gesture",
+   "label": "shake",
+   "counts": true
+  },
+  {
+   "t": 90.482,
+   "kind": "gesture",
+   "label": "wave",
+   "counts": true
+  },
+  {
+   "t": 93.403,
+   "kind": "word",
+   "label": "on",
+   "counts": true
+  },
+  {
+   "t": 100.442,
+   "kind": "word",
+   "label": "stop",
+   "counts": true
+  },
+  {
+   "t": 118.771,
+   "kind": "word",
+   "label": "go",
+   "counts": true
+  },
+  {
+   "t": 125.832,
+   "kind": "gesture",
+   "label": "wave",
+   "counts": true
+  },
+  {
+   "t": 129.345,
+   "kind": "word",
+   "label": "on",
+   "counts": true
+  },
+  {
+   "t": 138.744,
+   "kind": "gesture",
+   "label": "knock",
+   "counts": true
+  },
+  {
+   "t": 142.222,
+   "kind": "gesture",
+   "label": "shake",
+   "counts": true
+  },
+  {
+   "t": 151.863,
+   "kind": "gesture",
+   "label": "knock",
+   "counts": true
+  },
+  {
+   "t": 154.953,
+   "kind": "gesture",
+   "label": "circle",
+   "counts": true
+  },
+  {
+   "t": 162.385,
+   "kind": "gesture",
+   "label": "wave",
+   "counts": true
+  },
+  {
+   "t": 165.524,
+   "kind": "word",
+   "label": "off",
+   "counts": true
+  },
+  {
+   "t": 184.946,
+   "kind": "gesture",
+   "label": "wave",
+   "counts": true
+  },
+  {
+   "t": 195.454,
+   "kind": "gesture",
+   "label": "knock",
+   "counts": true
+  },
+  {
+   "t": 199.342,
+   "kind": "word",
+   "label": "on",
+   "counts": true
+  },
+  {
+   "t": 208.099,
+   "kind": "gesture",
+   "label": "wave",
+   "counts": true
+  },
+  {
+   "t": 211.31,
+   "kind": "word",
+   "label": "go",
+   "counts": true
+  },
+  {
+   "t": 220.748,
+   "kind": "gesture",
+   "label": "wave",
+   "counts": true
+  },
+  {
+   "t": 223.895,
+   "kind": "word",
+   "label": "stop",
+   "counts": true
+  },
+  {
+   "t": 233.169,
+   "kind": "gesture",
+   "label": "knock",
+   "counts": true
+  },
+  {
+   "t": 236.479,
+   "kind": "word",
+   "label": "go",
+   "counts": true
+  },
+  {
+   "t": 252.135,
+   "kind": "gesture",
+   "label": "wave",
+   "counts": true
+  },
+  {
+   "t": 255.599,
+   "kind": "word",
+   "label": "off",
+   "counts": true
+  },
+  {
+   "t": 263.218,
+   "kind": "gesture",
+   "label": "wave",
+   "counts": true
+  },
+  {
+   "t": 266.702,
+   "kind": "word",
+   "label": "stop",
+   "counts": true
+  },
+  {
+   "t": 274.663,
+   "kind": "gesture",
+   "label": "wave",
+   "counts": true
+  },
+  {
+   "t": 278.422,
+   "kind": "word",
+   "label": "stop",
+   "counts": true
+  },
+  {
+   "t": 287.749,
+   "kind": "word",
+   "label": "on",
+   "counts": true
+  }
+ ],
+ "chatter": [
+  108.627,
+  109.927,
+  111.227,
+  174.961,
+  176.261,
+  177.561,
+  244.938
+ ],
+ "actions": [
+  {
+   "t": 1.944,
+   "action": "visitor"
+  },
+  {
+   "t": 5.541,
+   "action": "message"
+  },
+  {
+   "t": 14.369,
+   "action": "visitor"
+  },
+  {
+   "t": 17.14,
+   "action": "message"
+  },
+  {
+   "t": 40.857,
+   "action": "dnd"
+  },
+  {
+   "t": 47.067,
+   "action": "visitor"
+  },
+  {
+   "t": 49.887,
+   "action": "message"
+  },
+  {
+   "t": 57.276,
+   "action": "visitor"
+  },
+  {
+   "t": 60.346,
+   "action": "message"
+  },
+  {
+   "t": 68.092,
+   "action": "visitor"
+  },
+  {
+   "t": 71.988,
+   "action": "urgent"
+  },
+  {
+   "t": 79.712,
+   "action": "visitor"
+  },
+  {
+   "t": 83.672,
+   "action": "urgent"
+  },
+  {
+   "t": 90.482,
+   "action": "visitor"
+  },
+  {
+   "t": 93.403,
+   "action": "message"
+  },
+  {
+   "t": 125.832,
+   "action": "visitor"
+  },
+  {
+   "t": 129.345,
+   "action": "message"
+  },
+  {
+   "t": 138.744,
+   "action": "visitor"
+  },
+  {
+   "t": 142.222,
+   "action": "urgent"
+  },
+  {
+   "t": 151.863,
+   "action": "visitor"
+  },
+  {
+   "t": 154.953,
+   "action": "message"
+  },
+  {
+   "t": 162.385,
+   "action": "visitor"
+  },
+  {
+   "t": 165.524,
+   "action": "cancel"
+  },
+  {
+   "t": 184.946,
+   "action": "visitor"
+  },
+  {
+   "t": 195.454,
+   "action": "visitor"
+  },
+  {
+   "t": 199.342,
+   "action": "message"
+  },
+  {
+   "t": 208.099,
+   "action": "visitor"
+  },
+  {
+   "t": 211.31,
+   "action": "ring"
+  },
+  {
+   "t": 220.748,
+   "action": "visitor"
+  },
+  {
+   "t": 223.895,
+   "action": "cancel"
+  },
+  {
+   "t": 233.169,
+   "action": "visitor"
+  },
+  {
+   "t": 236.479,
+   "action": "ring"
+  },
+  {
+   "t": 252.135,
+   "action": "visitor"
+  },
+  {
+   "t": 255.599,
+   "action": "cancel"
+  },
+  {
+   "t": 263.218,
+   "action": "visitor"
+  },
+  {
+   "t": 266.702,
+   "action": "cancel"
+  },
+  {
+   "t": 274.663,
+   "action": "visitor"
+  },
+  {
+   "t": 278.422,
+   "action": "cancel"
+  }
+ ],
+ "status": {
+  "battery_v": 3.935,
+  "temp_c": 33.7,
+  "wifi_rssi_dbm": -82,
+  "age_months": 5
+ },
+ "day": 2
+}
