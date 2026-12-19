@@ -1,0 +1,307 @@
+{
+ "team": 11,
+ "day": 1,
+ "tag": "quicktest",
+ "note": "",
+ "source": "board",
+ "valid": true,
+ "problems": [],
+ "hub_problems": [],
+ "created": "2026-12-19T10:08:48",
+ "kit": "2026-12-02",
+ "scene": {
+  "file": "scene_11.npz",
+  "sha256_12": "19a21a3e5ecc"
+ },
+ "info": {
+  "word_model": "ptq8",
+  "word_type": "int8",
+  "word_bits": 8,
+  "word_bytes": 43416,
+  "word_place": "sram",
+  "word_kernel": "simd",
+  "gesture_model": "ptq8",
+  "gesture_type": "int8",
+  "gesture_bits": 8,
+  "gesture_bytes": 41048,
+  "gesture_place": "sram",
+  "gesture_kernel": "simd",
+  "espnn": "yes",
+  "cpu_mhz": 240,
+  "sram_free": 223576,
+  "sram_largest": 163828,
+  "psram_size": 8388608,
+  "psram_free": 8115756,
+  "word_hop": 10,
+  "word_thr": "0.900",
+  "word_need": 2,
+  "word_cool": "1.00",
+  "gest_hop": 10,
+  "gest_thr": "0.900",
+  "gest_need": 2,
+  "gest_cool": "2.00",
+  "awake": "6.00"
+ },
+ "settings": "SETTINGS word_hop=10 word_thr=0.900 word_need=2 word_cool=1.00 gest_hop=10 gest_thr=0.900 gest_need=2 gest_cool=2.00 awake=6.00",
+ "speed": 1.0,
+ "seconds": 60.0,
+ "events": [
+  {
+   "t": 2.6,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 0.906,
+   "model_us": 641,
+   "seq": 0,
+   "wall": 2.602
+  },
+  {
+   "t": 5.59,
+   "kind": "word",
+   "label": "off",
+   "conf": 1.0,
+   "model_us": 697,
+   "seq": 1,
+   "wall": 5.6
+  },
+  {
+   "t": 17.59,
+   "kind": "word",
+   "label": "go",
+   "conf": 0.913,
+   "model_us": 696,
+   "seq": 2,
+   "wall": 17.604
+  },
+  {
+   "t": 26.6,
+   "kind": "gesture",
+   "label": "shake",
+   "conf": 0.915,
+   "model_us": 648,
+   "seq": 3,
+   "wall": 26.606
+  },
+  {
+   "t": 35.2,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 0.981,
+   "model_us": 647,
+   "seq": 4,
+   "wall": 35.214
+  },
+  {
+   "t": 38.39,
+   "kind": "word",
+   "label": "on",
+   "conf": 0.944,
+   "model_us": 694,
+   "seq": 5,
+   "wall": 38.41
+  },
+  {
+   "t": 54.2,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 1.0,
+   "model_us": 651,
+   "seq": 6,
+   "wall": 54.21
+  },
+  {
+   "t": 56.4,
+   "kind": "gesture",
+   "label": "shake",
+   "conf": 1.0,
+   "model_us": 646,
+   "seq": 7,
+   "wall": 56.41
+  }
+ ],
+ "actions": [
+  {
+   "t": 2.6,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 0,
+   "wall": 2.602
+  },
+  {
+   "t": 5.59,
+   "action": "cancel",
+   "cause": "word:off",
+   "seq": 1,
+   "wall": 5.6
+  },
+  {
+   "t": 35.2,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 2,
+   "wall": 35.216
+  },
+  {
+   "t": 38.39,
+   "action": "message",
+   "cause": "word:on",
+   "seq": 3,
+   "wall": 38.413
+  },
+  {
+   "t": 54.2,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 4,
+   "wall": 54.21
+  },
+  {
+   "t": 56.4,
+   "action": "urgent",
+   "cause": "gesture:shake",
+   "seq": 5,
+   "wall": 56.41
+  }
+ ],
+ "hub_replies": [
+  {
+   "reply": "Visitor #1 today: someone waved at the door. Battery: ~263 days left.",
+   "reply_source": "template",
+   "days_left": 263.1,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": false,
+   "notified": true,
+   "timings_ms": {
+    "battery": 35.3,
+    "reply": 0.1,
+    "total": 35.7
+   },
+   "round_trip_ms": 46.6,
+   "from_board_ms": 46.4,
+   "t": 2.6,
+   "action": "visitor"
+  },
+  {
+   "reply": "Cancelled (Visitor #1 today): visitor said \"off\" to cancel; no action needed. Battery: ~263 days left.",
+   "reply_source": "template",
+   "days_left": 263.1,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": false,
+   "notified": true,
+   "timings_ms": {
+    "battery": 10.7,
+    "reply": 0.0,
+    "total": 11.1
+   },
+   "round_trip_ms": 18.1,
+   "from_board_ms": 18.6,
+   "t": 5.59,
+   "action": "cancel"
+  },
+  {
+   "reply": "Visitor #2 today: someone waved at the door. Battery: ~229 days left.",
+   "reply_source": "template",
+   "days_left": 229.2,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": false,
+   "notified": true,
+   "timings_ms": {
+    "battery": 17.1,
+    "reply": 0.0,
+    "total": 17.6
+   },
+   "round_trip_ms": 41.1,
+   "from_board_ms": 43.1,
+   "t": 35.2,
+   "action": "visitor"
+  },
+  {
+   "reply": "Message request (Visitor #2 today): visitor said \"on\" to leave a message. Battery: ~229 days left.",
+   "reply_source": "template",
+   "days_left": 229.2,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": false,
+   "notified": true,
+   "timings_ms": {
+    "battery": 14.6,
+    "reply": 0.0,
+    "total": 15.4
+   },
+   "round_trip_ms": 26.9,
+   "from_board_ms": 28.4,
+   "t": 38.39,
+   "action": "message"
+  },
+  {
+   "reply": "Visitor #3 today: someone waved at the door. Battery: ~209 days left.",
+   "reply_source": "template",
+   "days_left": 208.7,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": false,
+   "notified": true,
+   "timings_ms": {
+    "battery": 26.1,
+    "reply": 0.0,
+    "total": 26.6
+   },
+   "round_trip_ms": 40.5,
+   "from_board_ms": 41.4,
+   "t": 54.2,
+   "action": "visitor"
+  },
+  {
+   "reply": "URGENT ALERT (Visitor #3 today): visitor shook the doorbell urgently! Please check the door now. Battery: ~209 days left.",
+   "reply_source": "template",
+   "days_left": 208.7,
+   "battery_source": "A1 server http://127.0.0.1:8001",
+   "dnd": false,
+   "notified": true,
+   "timings_ms": {
+    "battery": 15.7,
+    "reply": 0.0,
+    "total": 16.4
+   },
+   "round_trip_ms": 29.1,
+   "from_board_ms": 29.9,
+   "t": 56.4,
+   "action": "urgent"
+  }
+ ],
+ "summary": {
+  "why": "end",
+  "audio_samples": 960000,
+  "imu_samples": 3000,
+  "frames_ok": 6001,
+  "bad_crc": 0,
+  "bad_len": 0,
+  "missing_frames": 0,
+  "feat_frames": 2999,
+  "feat_avg_us": 1778,
+  "feat_max_us": 1967,
+  "feat_total_us": 5333551,
+  "word_runs": 296,
+  "word_avg_us": 694,
+  "word_max_us": 789,
+  "word_total_us": 205434,
+  "gest_runs": 291,
+  "gest_avg_us": 646,
+  "gest_max_us": 747,
+  "gest_total_us": 188174,
+  "detect_total_us": 847,
+  "detect_max_us": 7,
+  "send_total_us": 439,
+  "busy_total_us": 12736493,
+  "events": 8,
+  "actions": 6,
+  "bytes_in": 2034013,
+  "bytes_out": 336,
+  "wall_ms": 60003
+ },
+ "laptop": {
+  "bytes_sent": 2034000,
+  "wall_s": 60.0,
+  "late_max_s": 0.015,
+  "frames_dropped_from_board": 0,
+  "resyncs": 0
+ }
+}
